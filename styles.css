@@ -1,0 +1,80 @@
+:root {
+  color-scheme: light;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #222;
+  background: #ececec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 8rem;
+  row-gap: 2rem;
+  width: min(100% - 2rem, 78rem);
+  margin: 4rem auto;
+}
+
+.page-header {
+  grid-column: 1 / -1;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.page-header p,
+.empty-message {
+  color: #666;
+}
+
+.collection {
+  min-width: 0;
+}
+
+.collection > h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.tracks {
+  display: grid;
+  gap: 1rem;
+}
+
+.track {
+  padding: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.track h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.track p {
+  margin: 0.25rem 0 0.75rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.track audio {
+  display: block;
+  width: 100%;
+}
+
+@media (max-width: 42rem) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+}
