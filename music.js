@@ -1,6 +1,7 @@
 // Add audio files to the music folder, then add them to the matching list.
 const coversAndRemakes = [
   // { title: "Song title", artist: "Original artist", file: "music/song-file.mp3" },
+  { title: "Moon River", artist: "Originally by Frank Ocean", file: "music/remakes/moonriver.wav" },
   { title: "New Slaves", artist: "Originally by Kanye West", file: "music/remakes/newslavesremake.wav" },
   { title: "Nikes", artist: "Originally by Frank Ocean", file: "music/remakes/nikes.wav" },
   { title: "How To Disappear Completely", artist: "Originally by Radiohead", file: "music/remakes/howtodisappearcompletely.wav" },
@@ -12,9 +13,15 @@ const coversAndRemakes = [
 const originalSongs = [
   // { title: "Song title", file: "music/song-file.mp3" },
   { title: "midiharmony.wav", file: "music/makes/midiharmony.wav" },
+  { title: "wehavetheweekndathome.wav", file: "music/makes/theweekndtypebeat.wav" },
   { title: "myeomnispheregreier.wav", file: "music/makes/myeomnispheregreier.wav" },
+  { title: "shoty.wav", file: "music/makes/thisisbratthhhhiiiooootypebeat.wav" },
   { title: "5unison.wav", file: "music/makes/travisscott5unisonsynthbeat.wav" },
   { title: "artistdrums.wav", file: "music/makes/artistdrums.wav" },
+  { title: "clashroyaleovertime.wav", file: "music/makes/clashroyaleovertime.wav" },
+  { title: "pitchperfect.wav", file: "music/makes/peachperfect.wav" },
+  { title: "midiharmony2.wav", file: "music/makes/peachperferct2.wav" },
+  { title: "educationalyoutubevideooutrotypebeat.wav", file: "music/makes/ytessayoutroahhhhsang.wav" },
 ];
 
 function renderTracks(containerId, tracks, emptyMessage) {
