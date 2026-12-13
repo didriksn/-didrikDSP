@@ -2,8 +2,8 @@
 const coversAndRemakes = [
   // { title: "Song title", artist: "Original artist", file: "music/song-file.mp3" },
   { title: "Moon River", artist: "Originally by Frank Ocean", file: "music/remakes/moonriver.wav" },
-  { title: "New Slaves", artist: "Originally by Kanye West", file: "music/remakes/newslavesremake.wav" },
-  { title: "Nikes", artist: "Originally by Frank Ocean", file: "music/remakes/nikes.wav" },
+  { title: "New Slaves (outro)", artist: "Originally by Kanye West", file: "music/remakes/newslavesremake.wav" },
+  { title: "Nikes (first part)", artist: "Originally by Frank Ocean", file: "music/remakes/nikes.wav" },
   { title: "How To Disappear Completely", artist: "Originally by Radiohead", file: "music/remakes/howtodisappearcompletely.wav" },
   { title: "Creep", artist: "Originally by Radiohead", file: "music/remakes/creep.wav" },
   { title: "Innocence", artist: "Originally by Daniel Caesar", file: "music/remakes/innocence.wav" },
